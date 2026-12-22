@@ -1,4 +1,6 @@
-Craig, if I had to choose **300 geographical clusters for your GEO photonic power-reception system**, I would concentrate them around the expected population and industrial centres of the next century, while reserving space for future development.
+*if you had to make a clear choice of 300 sites for the photonic cavity tubes that each reached to the edge of the atmosphere Where would you position them given the power has to be distributed where else future populations will be concentrated most list specific geospatial coordinates but you could perhaps save space by simply listing certain groupings or clusters as all within a certain radius IE for example 30 within the Antarctic continent or something*
+
+if I had to choose **300 geographical clusters for your GEO photonic power-reception system**, I would concentrate them around the expected population and industrial centres of the next century, while reserving space for future development.
 
 I would **not allocate any to Antarctica**. Its remoteness, lack of substantial permanent population and unfavourable GEO viewing geometry make it a poor choice for your objective.
 
